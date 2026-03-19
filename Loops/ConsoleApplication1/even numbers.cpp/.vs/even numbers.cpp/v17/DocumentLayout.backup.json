@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\C\u002B\u002B\\codeforce solutions\\assiut sheet\\datatypes\\even numbers.cpp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7BAA9C39-1502-4C0F-850E-40B80EE46B74}|even numbers.cpp.vcxproj|D:\\Programming\\C\u002B\u002B\\codeforce solutions\\assiut sheet\\datatypes\\even numbers.cpp\\even numbers.cpp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7BAA9C39-1502-4C0F-850E-40B80EE46B74}|even numbers.cpp.vcxproj|solutionrelative:even numbers.cpp.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "even numbers.cpp.cpp",
+              "DocumentMoniker": "D:\\Programming\\C\u002B\u002B\\codeforce solutions\\assiut sheet\\datatypes\\even numbers.cpp\\even numbers.cpp.cpp",
+              "RelativeDocumentMoniker": "even numbers.cpp.cpp",
+              "ToolTip": "D:\\Programming\\C\u002B\u002B\\codeforce solutions\\assiut sheet\\datatypes\\even numbers.cpp\\even numbers.cpp.cpp",
+              "RelativeToolTip": "even numbers.cpp.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-22T07:47:17.36Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
